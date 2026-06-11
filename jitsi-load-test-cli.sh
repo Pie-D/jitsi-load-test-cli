@@ -55,7 +55,7 @@ run_agent(){
     if [[ $ROOM_NUMBERS -eq 0 ]]; then  
         for i in `seq 1 $NUMBER`
         do
-            NICK=$TYPE"_$i"
+            NICK=$TYPE"CON25_$i"
             sleep $WAIT_TIME
 
             if [ -z ${SENDER_PIPELINE+x} ]; then
@@ -97,7 +97,7 @@ run_agent(){
             ROOM_NAME=$ROOM"_"$j
             for i in `seq 1 $NUMBER`
             do
-                NICK=$TYPE"_$i"
+                NICK=$TYPE"CON25_$i"
                 sleep $WAIT_TIME
 
                 if [ -z ${SENDER_PIPELINE+x} ]; then
